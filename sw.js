@@ -1,5 +1,5 @@
 /* فذكر — service worker: كل حاجة متخزنة، شغل أوفلاين كامل */
-var CACHE = 'fazkir-v1';
+var CACHE = 'fazkir-v2';
 var ASSETS = [
   './',
   './index.html',
