@@ -603,7 +603,7 @@ function toast(msg){
 function renderHeader(){
   var now=new Date(), g='', h='';
   try{ g=new Intl.DateTimeFormat('ar-EG-u-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(now).replace('،',''); }catch(e){}
-  try{ h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(now)+' هـ'; }catch(e){}
+  try{ h=new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(now); }catch(e){}
   document.getElementById('gDate').textContent=g;
   document.getElementById('hDate').textContent=h;
   document.getElementById('locName').textContent=S.city;
